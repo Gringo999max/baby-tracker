@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF6B9D</color>
+    <color name="primary_variant">#FF4081</color>
+    <color name="secondary">#7C4DFF</color>
+    <color name="background">#FFF8FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">#1A1A2E</color>
+    <color name="on_surface">#1A1A2E</color>
+
+    <!-- Tracker Colors -->
+    <color name="feeding_color">#FF6B9D</color>
+    <color name="sleep_color">#7C4DFF</color>
+    <color name="diaper_color">#00BFA5</color>
+    <color name="growth_color">#FFB74D</color>
+    <color name="health_color">#EF5350</color>
+    <color name="milestone_color">#42A5F5</color>
+</resources>

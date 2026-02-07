@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Baby Tracker</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Every Moment Matters</string>
+    <string name="onboarding_welcome_subtitle">Track your baby\'s feeding, sleep, diapers, and growth — all in one beautiful app</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_add_baby_title">Tell us about your little one</string>
+    <string name="onboarding_baby_name_hint">Baby\'s name</string>
+    <string name="onboarding_baby_dob_hint">Date of birth</string>
+    <string name="onboarding_add_photo">Add a photo</string>
+    <string name="onboarding_features_title">Everything you need</string>
+    <string name="onboarding_notifications_title">Stay on track</string>
+    <string name="onboarding_notifications_subtitle">Get gentle reminders for feeding, sleep, and more so you never miss a beat</string>
+    <string name="onboarding_enable_notifications">Enable Notifications</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_boy">Boy</string>
+    <string name="onboarding_girl">Girl</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">Unlock Premium</string>
+    <string name="paywall_subtitle">Join 500,000+ parents who trust Baby Tracker</string>
+    <string name="paywall_feature_1">Unlimited tracking history</string>
+    <string name="paywall_feature_2">Detailed statistics &amp; insights</string>
+    <string name="paywall_feature_3">Growth charts &amp; percentiles</string>
+    <string name="paywall_feature_4">Export reports for doctor visits</string>
+    <string name="paywall_feature_5">Multiple baby profiles</string>
+    <string name="paywall_feature_6">Custom reminders</string>
+    <string name="paywall_trial">Start 7-Day Free Trial</string>
+    <string name="paywall_yearly">Yearly — $29.99/year</string>
+    <string name="paywall_monthly">Monthly — $4.99/month</string>
+    <string name="paywall_restore">Restore Purchases</string>
+    <string name="paywall_terms">Cancel anytime. Terms apply.</string>
+    <string name="paywall_not_now">Not Now</string>
+    <string name="paywall_most_popular">Most Popular</string>
+    <string name="paywall_save_50">Save 50%</string>
+    <string name="paywall_best_value">Best Value</string>
+    <string name="paywall_per_week">That\'s less than $0.58/week</string>
+
+    <!-- Home -->
+    <string name="home_title">Today</string>
+    <string name="home_last_feeding">Last Feeding</string>
+    <string name="home_last_sleep">Last Sleep</string>
+    <string name="home_last_diaper">Last Diaper</string>
+    <string name="home_no_records">No records yet. Tap + to start tracking!</string>
+    <string name="home_good_morning">Good morning!</string>
+    <string name="home_good_afternoon">Good afternoon!</string>
+    <string name="home_good_evening">Good evening!</string>
+    <string name="home_daily_summary">Daily Summary</string>
+    <string name="home_ago">ago</string>
+
+    <!-- Feeding -->
+    <string name="feeding_title">Feeding</string>
+    <string name="feeding_breast">Breast</string>
+    <string name="feeding_bottle">Bottle</string>
+    <string name="feeding_solid">Solid Food</string>
+    <string name="feeding_left">Left</string>
+    <string name="feeding_right">Right</string>
+    <string name="feeding_both">Both</string>
+    <string name="feeding_duration">Duration</string>
+    <string name="feeding_amount">Amount (ml)</string>
+    <string name="feeding_start_timer">Start Timer</string>
+    <string name="feeding_stop_timer">Stop Timer</string>
+    <string name="feeding_save">Save Feeding</string>
+    <string name="feeding_notes">Notes (optional)</string>
+    <string name="feeding_type">Feeding Type</string>
+    <string name="feeding_food_type">What did baby eat?</string>
+
+    <!-- Sleep -->
+    <string name="sleep_title">Sleep</string>
+    <string name="sleep_start">Fell Asleep</string>
+    <string name="sleep_end">Woke Up</string>
+    <string name="sleep_quality">Sleep Quality</string>
+    <string name="sleep_quality_great">Great</string>
+    <string name="sleep_quality_good">Good</string>
+    <string name="sleep_quality_poor">Poor</string>
+    <string name="sleep_nap">Nap</string>
+    <string name="sleep_night">Night Sleep</string>
+    <string name="sleep_save">Save Sleep</string>
+    <string name="sleep_in_progress">Sleeping…</string>
+
+    <!-- Diaper -->
+    <string name="diaper_title">Diaper</string>
+    <string name="diaper_wet">Wet</string>
+    <string name="diaper_dirty">Dirty</string>
+    <string name="diaper_mixed">Mixed</string>
+    <string name="diaper_dry">Dry</string>
+    <string name="diaper_color">Color</string>
+    <string name="diaper_rash">Diaper Rash?</string>
+    <string name="diaper_save">Save Diaper</string>
+
+    <!-- Growth -->
+    <string name="growth_title">Growth</string>
+    <string name="growth_weight">Weight</string>
+    <string name="growth_height">Height</string>
+    <string name="growth_head">Head Circumference</string>
+    <string name="growth_save">Save Measurement</string>
+    <string name="growth_chart">Growth Chart</string>
+    <string name="growth_kg">kg</string>
+    <string name="growth_cm">cm</string>
+    <string name="growth_percentile">Percentile</string>
+
+    <!-- Milestones -->
+    <string name="milestones_title">Milestones</string>
+    <string name="milestones_achieved">Achieved</string>
+    <string name="milestones_upcoming">Upcoming</string>
+    <string name="milestones_add_photo">Add Photo</string>
+    <string name="milestones_add_note">Add Note</string>
+    <string name="milestones_first_smile">First Smile</string>
+    <string name="milestones_first_word">First Word</string>
+    <string name="milestones_first_step">First Steps</string>
+    <string name="milestones_premium_badge">Premium</string>
+
+    <!-- Statistics -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_daily">Daily</string>
+    <string name="stats_weekly">Weekly</string>
+    <string name="stats_monthly">Monthly</string>
+    <string name="stats_feeding_count">Feedings</string>
+    <string name="stats_sleep_total">Total Sleep</string>
+    <string name="stats_diaper_count">Diapers</string>
+    <string name="stats_trends">Trends</string>
+    <string name="stats_export">Export Report</string>
+    <string name="stats_premium_required">Premium Required</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_baby_profile">Baby Profile</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_units">Units</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_premium">Premium</string>
+    <string name="settings_export">Export Data</string>
+    <string name="settings_feedback">Send Feedback</string>
+    <string name="settings_rate">Rate Us</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_terms">Terms of Service</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_add_baby">Add Another Baby</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_language">Language</string>
+
+    <!-- Health -->
+    <string name="health_title">Health</string>
+    <string name="health_temperature">Temperature</string>
+    <string name="health_medicine">Medicine</string>
+    <string name="health_vaccine">Vaccine</string>
+    <string name="health_doctor_visit">Doctor Visit</string>
+    <string name="health_allergy">Allergy</string>
+    <string name="health_save">Save Record</string>
+
+    <!-- General -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="done">Done</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="history">History</string>
+    <string name="premium">Premium</string>
+    <string name="free_trial">Free Trial</string>
+    <string name="minutes_short">min</string>
+    <string name="hours_short">h</string>
+</resources>
